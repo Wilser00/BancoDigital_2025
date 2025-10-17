@@ -77,5 +77,5 @@ git push origin main
 
 -Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
 -Molina Guerrero Wilser
--Fecha: 12.10.2025
+-Fecha: 17.10.2025
 
